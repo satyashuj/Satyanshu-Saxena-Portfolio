@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://satyashuj.github.io/Satyanshu-Saxena-Portfolio/sitemap.xml
