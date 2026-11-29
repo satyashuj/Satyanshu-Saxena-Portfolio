@@ -30,5 +30,74 @@
 <url>
 <loc>https://satyashuj.github.io/Satyanshu-Saxena-Portfolio/contact.html</loc>
 </url>
+  
+
+
+  <!-- Main Portfolio Home Page -->
+  <url>
+    <loc>https://satyashuj.github.io/Satyanshu-Saxena-Portfolio/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Primary Profile Pages -->
+  <url>
+    <loc>https://satyashuj.github.io/Satyanshu-Saxena-Portfolio/qualification.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://satyashuj.github.io/Satyanshu-Saxena-Portfolio/certificates.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://satyashuj.github.io/Satyanshu-Saxena-Portfolio/personaldetails.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://satyashuj.github.io/Satyanshu-Saxena-Portfolio/gallery.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Project Pages -->
+  <url>
+    <loc>https://satyashuj.github.io/Satyanshu-Saxena-Portfolio/projects/smartcity.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://satyashuj.github.io/Satyanshu-Saxena-Portfolio/projects/hospital.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://satyashuj.github.io/Satyanshu-Saxena-Portfolio/projects/aiassistant.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://satyashuj.github.io/Satyanshu-Saxena-Portfolio/projects/voting.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
 
 </urlset>
