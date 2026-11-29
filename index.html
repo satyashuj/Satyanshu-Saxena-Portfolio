@@ -878,7 +878,50 @@ font-size:30px;
 
 }
 
+/* Resumes Section */
+#resumes .projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
 
+#resumes .card {
+  padding: 30px 25px;
+  border-radius: 18px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+#resumes .card:hover {
+  transform: translateY(-8px);
+}
+
+#resumes .card h3 {
+  padding: 0 0 12px 0;
+  font-size: 21px;
+}
+
+#resumes .card p {
+  padding: 0 0 20px 0;
+  min-height: auto;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #475569;
+}
+
+#resumes .project-btn {
+  margin: 0;
+  width: fit-content;
+  padding: 11px 22px;
+  border-radius: 8px;
+  font-size: 15px;
+}
 /* Responsive */
 
 /* ================= DESKTOP ================= */
@@ -1024,7 +1067,12 @@ font-size:16px;
 <h2 id="typing"></h2>
 
 <p>
-Java Full Stack Developer | Web Developer
+Java Full Stack Developer | Web Developer | Detail-oriented IT professional
+ with hands-on training 
+and project
+ experience in C#, ASP.NET MVC, ASP.NET Web Forms, Java, SQL Server and web technologies.
+ Interested in building reliable applications, 
+solving technical issues and continuously growing as a software developer.
 </p>
 
 <a href="SATYANHU SAXENA.pdf" class="btn" download>
@@ -1038,6 +1086,103 @@ Download Resume
 
 <a href="mailto:satyanshusaxena1481@gmail.com">📧 Email</a>
 
+</div>
+</div>
+
+</section>
+
+<!-- Resumes -->
+<section id="resumes">
+
+<h2 class="title">Choose the Profile for the Role</h2>
+
+<div class="projects">
+
+<!-- Resume 1 -->
+<div class="card card3">
+
+<h3>☕ Java Full Stack Developer</h3>
+
+<p>
+Core Java, JDBC, Swing , Spring, Spring Boot, JSP, Servlet, MS SQL Server, HTML5, CSS3 &amp; JavaScript.
+and web technologies</p>
+
+<a href="SATYANHU SAXENA.pdf" class="project-btn btn3" download>
+Download PDF
+</a>
+
+</div>
+
+<!-- Resume 2 -->
+<div class="card card2">
+
+<h3>🔷 .NET / Desktop Developer/ ASP.NET Developer</h3>
+
+<p>
+.NET C#, ASP.NET MVC, Web Forms, ADO.NET, EF, SQL Server., OOP, desktop GUI architecture, file/OCR integration &amp; database connectivity.
+</p>
+
+<a href="SATYANSHU_DOTNET_RESUME.pdf" class="project-btn btn2" download>
+Download PDF
+</a>
+
+</div>
+
+<!-- Resume 3 -->
+<div class="card card1">
+
+<h3>📊Technical / Application Support</h3>
+
+<p>
+Troubleshooting, application support, SQL, networking and issue diagnosis.
+</p>
+
+<a href="SATYANSHU_DATA_RESUME.pdf" class="project-btn btn1" download>
+Download PDF
+</a>
+
+</div>
+<!-- Resume: SEO Executive -->
+<div class="card card4">
+
+<h3>🔍 SEO Executive</h3>
+
+<p>
+On-Page &amp; Off-Page SEO, Keyword Research, Meta Tags, Sitemap/Robots.txt, Google Search Console &amp; Analytics.
+</p>
+
+<a href="SATYANSHU_SEO_RESUME.pdf" class="project-btn btn4" download>
+Download PDF
+</a>
+
+</div>
+
+<!-- Resume: Data Entry Operator (DEO) -->
+<div class="card card5">
+
+<h3>⌨️ Data Entry Operator (DEO)</h3>
+
+<p>
+High-Speed Typing, MS Excel, MS Word, Data Cleaning, Record Management, Form Filling &amp;
+Document Verification.
+</p>
+
+<a href="SATYANSHU_DEO_RESUME.pdf" class="project-btn btn5" download>
+Download PDF
+</a>
+
+</div>
+<!-- Resume 6: General / Basic Resume -->
+<div class="card card6">
+  <div>
+    <h3>📄 General / Basic Resume</h3>
+    <p>
+      Complete Overview: Education, Core Computer Skills, Communication, Office Operations &amp; Overall Profile.
+    </p>
+  </div>
+  <a href="resume.pdf" class="project-btn btn6" download>
+    Download PDF
+  </a>
 </div>
 </div>
 
@@ -1087,6 +1232,13 @@ Download Resume
 
 <div class="skill dotnet">🔷 .NET C#</div>
 <div class="skill dotnet">🔷 BASIC COMPUTER KNOWLEDGE</div>
+<div class="skill mssql">🗄️ <h3>AI Skills</h3>
+Prompt Engineering, ChatGPT, GitHub Copilot</div>
+
+
+<div class="skill git">💻 <h3>Programming</h3>
+C#, Java, Python, OOP, Data Structures</div>
+
 
 </div>
 
@@ -1126,7 +1278,8 @@ View Details →
 <h3>🏥 Hospital Management System</h3>
 
 <p>
-Java Swing application for managing patients, doctors, appointments, billing and hospital records through a user-friendly interface.
+Java Swing application for managing patients, doctors, appointments, billing and hospital
+ records through a user-friendly interface.
 </p>
 <a href="projects/hospital.html" class="project-btn btn5">
 View Details →
@@ -1160,7 +1313,8 @@ View Details →
 <h3>🗳 ECI Online Voting System</h3>
 
 <p>
-Secure online voting portal with Admin, Voter Registration, Candidate Management and Result System.
+Secure online voting portal with Admin, Voter Registration, Candidate Management 
+and Result System.
 </p>
 
 <a href="projects/voting.html" class="project-btn btn3">
@@ -1326,6 +1480,7 @@ linkedin.com/in/satyanshu-saxena-183219338/
 <p>
 © 2026 All Rights Reserved
 </p>
+<p> Software Developer Portfolio · Built with HTML, CSS & JavaScript · Keep Learning, Keep Growing.</p>
 
 </footer>
 
@@ -1333,7 +1488,7 @@ linkedin.com/in/satyanshu-saxena-183219338/
 
 <script>
 
-const text="Java Full Stack Developer";
+const text="Java Full Stack Developer.NET Developer · ASP.NET Developer ·";
 
 let i=0;
 
